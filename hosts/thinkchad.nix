@@ -25,7 +25,7 @@
   ];
 
   programs.adb.enable = true;
-  users.users.<your-username>.extraGroups = [ "adbusers" "kvm" ];
+  users.users.nick.extraGroups = [ "adbusers" "kvm" ];
 
   nixpkgs.config.allowUnfree = true;
 
