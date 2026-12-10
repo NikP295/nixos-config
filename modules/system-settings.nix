@@ -1,7 +1,7 @@
 { config, pkgs, lib, ... }:
 
 {
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
   
   # Auto upgrades (updates)
   system.autoUpgrade.enable = true;
