@@ -4,7 +4,7 @@
   inputs = {
     # NixOS official package source, using the nixos-24.11 branch here
     # went to 25.05
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.11";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     # Optional sysbar (and more) for wayland

@@ -15,6 +15,7 @@
     gptfdisk
     lshw
     usbutils
+    pipewire.jack
   ];
 
   networking.networkmanager.enable = true;
@@ -72,7 +73,6 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    jack.enable = true;
   };
 
   boot.loader.systemd-boot.enable = true; 

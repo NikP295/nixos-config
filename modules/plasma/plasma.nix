@@ -60,7 +60,6 @@
     alsa.support32Bit = true;
     audio.enable = true;
     pulse.enable = true;
-    jack.enable = true;
   };
   # Restart SDDM if it crashes after sleep
   systemd.services.sddm.serviceConfig.Restart = "always";

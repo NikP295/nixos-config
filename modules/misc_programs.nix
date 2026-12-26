@@ -29,8 +29,8 @@
 
   hardware.openrazer.enable = true;
 
-  services.dbus.packages = [ pkgs.libsForQt5.kglobalaccel ];  # for yakuake
-  
+  services.dbus.packages = [ pkgs.kdePackages.kglobalaccel ]; # something to do with yakuake
+
   users.users.nick = { extraGroups = [ "openrazer" ]; };
 
 }
