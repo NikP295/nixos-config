@@ -6,7 +6,7 @@
     vim
     zsh
     oh-my-zsh
-    neofetch
+    fastfetch
     home-manager
     git
     htop
